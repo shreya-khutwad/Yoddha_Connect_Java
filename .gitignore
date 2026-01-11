@@ -1,0 +1,27 @@
+# Java
+*.class
+
+# Maven
+target/
+
+# Gradle
+build/
+.gradle/
+
+# Firebase / Secrets
+serviceAccountKey.json
+firebase-adminsdk-*.json
+google-services.json
+.env*
+src/main/resources/*.json
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs
+*.log
